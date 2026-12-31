@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UGDC Construction | Building the Future</title>
+
+    <meta name="description" content="UGDC Construction offers building, engineering, architecture and construction services.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+            UGDC <span>CONSTRUCTION</span>
+        </div>
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </button>
+
+        <nav id="navbar">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#engineering">Engineering</a>
+            <a href="#machinery">Machinery</a>
+            <a href="#quote">Get Quote</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HOME -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Building the Future Together</h1>
+
+            <p>
+                Professional Construction, Engineering
+                and Architectural Solutions.
+            </p>
+
+            <a href="#services" class="btn">
+                Explore Our Services
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT COMPANY -->
+
+    <section id="about" class="section about">
+
+        <h2>About Our Company</h2>
+
+        <p>
+            UGDC Construction is a construction company
+            concept focused on building quality structures,
+            providing engineering solutions and delivering
+            professional construction services.
+
+            Our goal is to support residential,
+            commercial and industrial development.
+        </p>
+
+    </section>
+
+
+    <!-- CONSTRUCTION SERVICES -->
+
+    <section id="services" class="section">
+
+        <h2>Our Construction Services</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+
+                <h3>Building Construction</h3>
+
+                <p>
+                    Residential and commercial building projects.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Road Construction</h3>
+
+                <p>
+                    Road development and infrastructure projects.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Renovation</h3>
+
+                <p>
+                    Building repairs, upgrades and renovations.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Project Management</h3>
+
+                <p>
+                    Construction planning and project coordination.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BUILDING PROJECTS -->
+
+    <section id="projects" class="section projects">
+
+        <h2>Our Building Projects</h2>
+
+        <div class="card-container">
+
+            <div class="project-card">
+
+                <img src="images/building1.jpg"
+                     alt="Residential building">
+
+                <h3>Residential Buildings</h3>
+
+                <p>
+                    Modern residential construction.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img src="images/building2.jpg"
+                     alt="Commercial building">
+
+                <h3>Commercial Buildings</h3>
+
+                <p>
+                    Business and office construction.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img src="images/building3.jpg"
+                     alt="Industrial building">
+
+                <h3>Industrial Buildings</h3>
+
+                <p>
+                    Industrial construction solutions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ENGINEERING -->
+
+    <section id="engineering" class="section engineering">
+
+        <h2>Engineering & Architecture</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+
+                <h3>Civil Engineering</h3>
+
+                <p>
+                    Civil engineering and infrastructure solutions.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Structural Engineering</h3>
+
+                <p>
+                    Structural design and building solutions.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Architecture</h3>
+
+                <p>
+                    Architectural planning and building designs.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EQUIPMENT & MACHINERY -->
+
+    <section id="machinery" class="section">
+
+        <h2>Equipment & Machinery</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+
+                <img src="images/machinery1.jpg"
+                     alt="Construction machinery">
+
+                <h3>Construction Equipment</h3>
+
+                <p>
+                    Equipment and machinery for construction projects.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <img src="images/construction-team.jpg"
+                     alt="Construction team">
+
+                <h3>Professional Workforce</h3>
+
+                <p>
+                    Construction teams and project personnel.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REQUEST A QUOTE -->
+
+    <section id="quote" class="section quote">
+
+        <h2>Request a Construction Quote</h2>
+
+        <form id="quoteForm">
+
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="tel"
+                id="customerPhone"
+                placeholder="Phone Number"
+                required
+            >
+
+            <select id="serviceType" required>
+
+                <option value="">Select Construction Service</option>
+
+                <option>Building Construction</option>
+                <option>Road Construction</option>
+                <option>Renovation</option>
+                <option>Project Management</option>
+                <option>Civil Engineering</option>
+                <option>Architecture</option>
+
+            </select>
+
+            <textarea
+                id="projectDetails"
+                placeholder="Describe Your Project"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Submit Quote Request
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="section contact">
+
+        <h2>Contact Our Company</h2>
+
+        <p>Phone: +265 999 000 000</p>
+
+        <p>Email: info@ugdconstruction.com</p>
+
+        <p>Location: Malawi</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 UGDC Construction.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Powered by Universal Global Digital Company
+        </p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
